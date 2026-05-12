@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bunga Mekar — Flat Minimal</title>
+  <link rel="stylesheet" href="bunga-modern.css" />
+</head>
+<body>
+  <div class="scene">
+    <div class="controls">
+      <button type="button" id="btnBloom" class="btn">Mekarkan</button>
+    </div>
+
+    <!-- Partikel cahaya kuning di sekitar bunga -->
+    <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+
+    <!-- Akar interaksi + ayunan -->
+    <div class="plant-interactive" id="plantInteractive">
+      <div class="plant-sway">
+        <div class="plant" id="plant">
+          <!-- Batang -->
+          <div class="stem" aria-hidden="true"></div>
+
+          <!-- Daun -->
+          <div class="leaves">
+            <div class="leaf leaf--left"></div>
+            <div class="leaf leaf--right"></div>
+          </div>
+
+          <!-- Kepala bunga: kelopak + pusat -->
+          <div class="flower-head">
+            <div class="petals">
+              <div class="petal" style="--i: 0"></div>
+              <div class="petal" style="--i: 1"></div>
+              <div class="petal" style="--i: 2"></div>
+              <div class="petal" style="--i: 3"></div>
+              <div class="petal" style="--i: 4"></div>
+              <div class="petal" style="--i: 5"></div>
+            </div>
+            <div class="flower-center" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="bunga-modern.js"></script>
+</body>
+</html>
